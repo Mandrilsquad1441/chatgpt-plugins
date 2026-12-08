@@ -1,6 +1,6 @@
 # Juan Beltrán’s plugins
 
-Download a plugin by selecting its name below. The collection includes 26 plugins migrated from my GPTs and four plugins for desktop workflows.
+Download a plugin by selecting its name below. The collection includes 28 plugins migrated from my GPTs and four plugins for desktop workflows.
 
 ## Use a plugin
 
@@ -12,6 +12,7 @@ The chat counts are the usage bands shown for the original GPTs on December 8, 2
 
 | Plugin | Original GPT chats | What it does |
 | --- | ---: | --- |
+| [Anthropology Analyst](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/anthropology-analyst.zip) | 25K+ | Study objects and photographs. Separates visible details from interpretations and attributes cultural context to its source. |
 | [Data Analyst](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/data-analyst.zip) | 25K+ | Analyze and chart data. |
 | [Looker Studio Pro](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/looker-studio-pro.zip) | 25K+ | Build Looker Studio dashboards. |
 | [Academic Researcher](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/academic-researcher.zip) | 10K+ | Research papers with citations. The original Relevance AI action did not transfer. Provide the paper or a source link. |
@@ -19,6 +20,7 @@ The chat counts are the usage bands shown for the original GPTs on December 8, 2
 | [B2B Lead Generation AI](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/b2b-lead-generation-ai.zip) | 5K+ | Qualify B2B prospects. |
 | [Digital Marketing Manager](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/digital-marketing-manager.zip) | 5K+ | Plan digital campaigns. |
 | [Tableau Expert](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/tableau-expert.zip) | 5K+ | Build Tableau dashboards. |
+| [Candidates Analyzer](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/candidates-analyzer.zip) | 1K+ | Map CV evidence to job needs. Quotes supplied materials, flags missing evidence and suggests follow-up questions for a human reviewer. |
 | [Chrome Extension Guide](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/chrome-extension-guide.zip) | 1K+ | Build Chrome extensions. |
 | [Dataiku Guide](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/dataiku-guide.zip) | 1K+ | Design Dataiku workflows. |
 | [Landing Page Pro](https://github.com/Mandrilsquad1441/chatgpt-plugins/releases/latest/download/landing-page-pro.zip) | 1K+ | Review landing page copy. The original custom action did not transfer. Provide page copy or a screenshot for an audit. |
